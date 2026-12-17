@@ -1,0 +1,42 @@
+[
+    {
+        "date": "2026-09-26 10:34:04",
+        "actual_speaker": "Unknown Speaker",
+        "predicted_speaker": "Unknown Speaker",
+        "similarity": 0.32911181449890137,
+        "processing_time": 2.1518,
+        "correct": true
+    },
+    {
+        "date": "2026-09-26 10:34:33",
+        "actual_speaker": "Harini G",
+        "predicted_speaker": "Harini G",
+        "similarity": 0.5106037855148315,
+        "processing_time": 2.3798,
+        "correct": true
+    },
+    {
+        "date": "2026-09-26 21:27:22",
+        "actual_speaker": "Harini G",
+        "predicted_speaker": "Harini G",
+        "similarity": 0.7110089063644409,
+        "processing_time": 3.5647,
+        "correct": true
+    },
+    {
+        "date": "2026-09-26 21:27:55",
+        "actual_speaker": "Harini G",
+        "predicted_speaker": "Harini G",
+        "similarity": 0.3734239935874939,
+        "processing_time": 5.1262,
+        "correct": true
+    },
+    {
+        "date": "2026-09-26 21:28:41",
+        "actual_speaker": "Unknown Speaker",
+        "predicted_speaker": "Unknown Speaker",
+        "similarity": 0.28268009424209595,
+        "processing_time": 4.1892,
+        "correct": true
+    }
+]
